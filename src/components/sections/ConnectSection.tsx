@@ -12,7 +12,7 @@ export function ConnectSection() {
           <div className="max-w-4xl mx-auto text-center md:text-left min-w-0">
             <div className="space-y-6 mb-12 min-w-0">
               <p className="h2 tracking-tight break-all">ismail.vali@yieldsec.com</p>
-              <p className="h2 tracking-tight break-all">ismail.vali@gamingcompliance.com</p>
+              <p className="h2 tracking-tight break-all">ismail.vali@gamblingintel.com</p>
             </div>
 
             <SocialLinks variant="dark" className="justify-center md:justify-start" />

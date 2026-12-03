@@ -19,15 +19,15 @@ export function AboutSection() {
           <div className="max-w-6xl mx-auto space-y-16">
             <div className="space-y-8">
               <p className="h3 leading-snug">
-              Ismail Vali is the President of <a href="https://gamingcompliance.com/" target="_blank" rel="noopener noreferrer" className="text-blue-700">Gaming Compliance International (GCI)</a> and the inventor, founder and former CEO of <a href="https://yieldsec.com/" target="_blank" rel="noopener noreferrer" className="text-blue-700">Yield Sec™</a>. He leads a global team across the operations of a technical intelligence platform that monitors, polices, enforces, and optimizes the marketplace across online gaming, streaming, crypto and consumer goods.
+                Ismail Vali is the Founder and CEO of <a href="https://gamblingintel.com/" target="_blank" rel="noopener noreferrer" className="text-blue-700">Gambling Intel</a>, the inventor, founder and former CEO of <a href="https://yieldsec.com/" target="_blank" rel="noopener noreferrer" className="text-blue-700">Yield Sec™</a>, and former President of <a href="https://gamingcompliance.com/" target="_blank" rel="noopener noreferrer" className="text-blue-700">Gaming Compliance International (GCI)</a>. He leads a team, including members of the Yield Sec team, that brings together market monitoring, audience and activity analysis, commercial strategy, policy and optimization across the total online gambling marketplace.
               </p>
 
               <p className="h3 leading-snug">
-                From a career spanning online gaming, product development, marketing, and online operations, including multiple C-level roles across the betting and gaming industry, and with a BA and MA in Law from Brasenose College, Oxford University, Ismail created a unique solution to a long-standing online industry problem: the impact of crime on commerce, communities, and consumers.
+               From a career spanning online gaming, product development, marketing, and online operations, including multiple C-level roles across the betting and gaming industry, and with a BA and MA in Law from Brasenose College, Oxford University, Ismail created a unique solution to a long-standing online industry problem: the impact of crime on commerce, communities, and consumers.
               </p>
 
               <p className="h3 leading-snug">
-                 In his role as President, he drives GCI’s AI-powered compliance and regulatory technology platform to deliver marketplace transparency, enhanced data capture, actionable intelligence, and transaction monitoring that helps governments, regulators, tribal nations, and operators move their online gaming marketplaces from chaos to control.
+                 In his role as Founder and CEO of Gambling Intel, he drives its data-driven intelligence, advocacy and optimization, helping licensed operators, affiliates, technology and payment providers, suppliers, governments and trade associations to understand their total marketplace and improve its outcomes for commerce, communities and consumers.
               </p>
             </div>
 

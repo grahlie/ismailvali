@@ -101,7 +101,7 @@
 
   .section-title {
     font-weight: var(--font-weight-black);
-    font-size: clamp(40px, 11vw, 160px);
+    font-size: clamp(32px, 11vw, 160px);
     color: var(--foreground);
     text-transform: uppercase;
     text-align: left;
@@ -122,7 +122,7 @@
     }
 
     .section-title {
-      font-size: clamp(64px, 16vw, 240px); /* Responsive font size for desktop - bigger from start */
+      font-size: clamp(32px, 12vw, 240px); /* Responsive font size for desktop - bigger from start */
       text-align: left; /* Re-align on desktop */
       left: -4vw; /* Desktop positioning */
     }

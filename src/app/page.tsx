@@ -1,13 +1,13 @@
 import { SocialLinks } from "@/components/SocialLinks";
 import { AboutSection } from "@/components/sections/AboutSection";
-import { CgiSection } from "@/components/sections/CgiSection";
+import { GamblingIntelSection } from "@/components/sections/GamblingIntel";
 import { ConnectSection } from "@/components/sections/ConnectSection";
 import { YieldSecSection } from "@/components/sections/YieldSecSection";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 
-const headerText = "Ismail Vali is the President of GCI and the inventor, founder and former CEO of Yield Sec™, a leading technical intelligence platform for online marketplaces.";
+const headerText = "Ismail Vali is the founder and CEO of Gambling Intel and the inventor, founder and former CEO of Yield Sec™, a leading technical intelligence platform for online marketplaces.";
 
 function HeroActions() {
   return (
@@ -75,7 +75,7 @@ export default function Home() {
       </section>
 
       <AboutSection />
-      <CgiSection />
+      <GamblingIntelSection />
       <YieldSecSection />
       <ConnectSection />
     </main>
