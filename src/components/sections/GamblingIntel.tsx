@@ -11,7 +11,9 @@ export function GamblingIntelSection() {
           <h2 className="section-title mb-8">Gambling Intel</h2>
           <div className="max-w-6xl mx-auto space-y-16">
             <p className="h3 leading-snug">
-            Founded by Ismail Vali and members of the Yield Sec team, Gambling Intel brings together expertise in market monitoring, audience and activity analysis, commercial strategy, policy, and optimization. Because understanding the total market drives better results, we work with all legal stakeholders, including licensed operators, affiliates, technology and payment providers, suppliers, governments, and trade associations, so gambling delivers its intended value to local commerce, communities, and consumers.
+            Founded by Ismail Vali, founder and former CEO of Yield Sec, Gambling Intel delivers intelligence, advocacy and optimization for the total online gambling marketplace – regulated, unregulated and unacknowledged.
+            Bringing together expertise in marketplace monitoring, audience and activity analysis, commercial strategy and policy, Gambling Intel works with all legal marketplace stakeholders, including licensed operators, affiliates, technology platforms, payment providers, suppliers and the wider industry supply chain, as well as governments and trade associations.
+            Our mission is to help legal stakeholders achieve their marketplace objectives and optimize marketplace outcomes so that gambling delivers its intended benefits to local commerce, community and consumers.
             </p>
             <div className="flex justify-start">
               <Button size="lg" className="button-text max-w-full whitespace-normal h-auto py-2" asChild>

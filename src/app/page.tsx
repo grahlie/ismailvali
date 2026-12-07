@@ -6,6 +6,7 @@ import { YieldSecSection } from "@/components/sections/YieldSecSection";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
+import { CgiSection } from "@/components/sections/CgiSection";
 
 const headerText = "Ismail Vali is the founder and CEO of Gambling Intel and the inventor, founder and former CEO of Yield Sec™, a leading technical intelligence platform for online marketplaces.";
 
@@ -76,6 +77,7 @@ export default function Home() {
 
       <AboutSection />
       <GamblingIntelSection />
+      <CgiSection />
       <YieldSecSection />
       <ConnectSection />
     </main>
