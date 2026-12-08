@@ -193,4 +193,22 @@ export const press: PressItem[] = [
     url: "https://igamingbusiness.com/legal-compliance/illegal-gambling-websites-2-5-of-online-gamblers-in-latest-uk-survey/",
     logo: "/press/igb.png"
   },
+  {
+    id: 1032,
+    title: "Gambling Intel launches to fight $6trn ‘Grand Theft Gambling’",
+    url: "https://sbcnews.co.uk/latestnews/2026/12/01/gambling-intel-vali-launch/",
+    logo: "/press/sbc.png"
+  },
+  {
+    id: 1033,
+    title: "Ismail Vali launches Gambling Intel to track online betting market",
+    url: "https://igamingbusiness.com/igaming/former-yield-sec-chief-launches-gambling-intel-to-track-online-betting-market/",
+    logo: "/press/igb.png"
+  },
+  {
+    id: 1034,
+    title: "“Grand Theft Gambling” – Ismail Vali launches Gambling Intel",
+    url: "https://sigma.world/news/grand-theft-gambling/",
+    logo: "/press/sigma.png"
+  },
 ];
