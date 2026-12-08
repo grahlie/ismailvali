@@ -1,5 +1,3 @@
-"use client";
-
 import { SocialLinks } from "@/components/SocialLinks";
 import { FadeInSection } from "@/components/ui/fade-in-section";
 
