@@ -148,4 +148,18 @@ export const media: MediaItem[] = [
         title: "Ismail Vali - Speech Highlights September 2026",
         thumbnail: "/masonry/J8PcO0cLKS0.jpg"
     },
+    {
+        id: 23,
+        type: "video",
+        youtubeId: "8-_0zAurQl0",
+        title: "Ismail Vali with On The Margin - September 2026",
+        thumbnail: "/masonry/8-_0zAurQl0.png"
+    },
+    {
+        id: 24,
+        type: "video",
+        youtubeId: "d9_hAeoQr-I",
+        title: "Ismail Vali with On the Margin - September 2026",
+        thumbnail: "/masonry/d9_hAeoQr-I.png"
+    },
 ];

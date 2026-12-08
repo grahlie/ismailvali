@@ -16,6 +16,9 @@ export function GamblingIntelSection() {
             Our mission is to help legal stakeholders achieve their marketplace objectives and optimize marketplace outcomes so that gambling delivers its intended benefits to local commerce, community and consumers.
             </p>
             <div className="flex justify-start">
+              <img src="/companies/gamblingintel.svg" alt="Gambling Intel" className="h-12 w-auto" />
+            </div>
+            <div className="flex justify-start">
               <Button size="lg" className="button-text max-w-full whitespace-normal h-auto py-2" asChild>
                 <a href="https://gamblingintel.com/" target="_blank" rel="noopener noreferrer">
                   Visit GamblingIntel.com
