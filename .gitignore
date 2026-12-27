@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Claude Code: agent worktrees and local settings stay out; the shared settings file is kept
+.claude/*
+!.claude/settings.json
